@@ -1,0 +1,6 @@
+{
+  "name": "ShopSmart",
+  "description": "Comprehensive corporate B2C e-commerce platform with elegant interface, interactive pages, and AI chatbot.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
